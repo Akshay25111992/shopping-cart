@@ -1,0 +1,82 @@
+[
+  {
+    "name": "cornflakes",
+    "description": "Food",
+    "price": [
+      {
+        "amount": 1000.0,
+        "currency": "USD",
+        "countryCode": "US"
+      },
+      {
+        "amount": 900.0,
+        "currency": "EUR",
+        "countryCode": "DE"
+      }
+    ]
+  },
+  {
+    "name": "cheerios",
+    "description": "Food",
+    "price": [
+      {
+        "amount": 1000.0,
+        "currency": "USD",
+        "countryCode": "US"
+      },
+      {
+        "amount": 900.0,
+        "currency": "EUR",
+        "countryCode": "DE"
+      }
+    ]
+  },
+  {
+    "name": "frosties",
+    "description": "Food",
+    "price": [
+      {
+        "amount": 1000.0,
+        "currency": "USD",
+        "countryCode": "US"
+      },
+      {
+        "amount": 900.0,
+        "currency": "EUR",
+        "countryCode": "DE"
+      }
+    ]
+  },
+  {
+    "name": "shreddies",
+    "description": "Food",
+    "price": [
+      {
+        "amount": 1000.0,
+        "currency": "USD",
+        "countryCode": "US"
+      },
+      {
+        "amount": 900.0,
+        "currency": "EUR",
+        "countryCode": "DE"
+      }
+    ]
+  },
+  {
+    "name": "weetabix",
+    "description": "Food",
+    "price": [
+      {
+        "amount": 1000.0,
+        "currency": "USD",
+        "countryCode": "US"
+      },
+      {
+        "amount": 900.0,
+        "currency": "EUR",
+        "countryCode": "DE"
+      }
+    ]
+  }
+]
